@@ -1,0 +1,49 @@
+.cardRegistro {
+    border: 1px solid black;
+    margin-top: 10px;
+    width: 700px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}
+
+.cardRegistro .botao, 
+.cardRegistro .botao2 {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.cardRegistro .botao:hover, 
+.cardRegistro .botao2:hover {
+    background-color: #0056b3;
+}
+
+.cardRegistro .botao:active, 
+.cardRegistro .botao2:active {
+    background-color: #003f7f;
+}
+
+.cardRegistro h2 {
+    font-size: 18px;
+    color: #333;
+    margin: 0;
+    flex-grow: 1; 
+    text-align: left;
+}
+
+div p {
+    text-align: center;
+    font-size: 18px;
+    color: #666;
+    font-style: italic;
+    margin-top: 20px;
+}
